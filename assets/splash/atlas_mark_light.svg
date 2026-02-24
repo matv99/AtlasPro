@@ -1,0 +1,14 @@
+<svg width="128" height="128" viewBox="0 0 128 128" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="atlasAccentLight" x1="14" y1="14" x2="114" y2="114" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#8EB8FF" />
+      <stop offset="1" stop-color="#4A7AF5" />
+    </linearGradient>
+  </defs>
+  <rect x="14" y="14" width="100" height="100" rx="22" stroke="url(#atlasAccentLight)" stroke-width="10" />
+  <path d="M64 30V98" stroke="#D6E4FF" stroke-width="6" stroke-linecap="round" stroke-opacity="0.78" />
+  <path d="M30 64H98" stroke="#D6E4FF" stroke-width="6" stroke-linecap="round" stroke-opacity="0.78" />
+  <circle cx="64" cy="64" r="25" stroke="#ECF3FF" stroke-width="7" />
+  <circle cx="64" cy="64" r="11" fill="#9CBFFF" />
+  <path d="M92 16L112 16L112 36Z" fill="#B6CEFF" />
+</svg>
